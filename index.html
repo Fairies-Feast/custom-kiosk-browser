@@ -1,0 +1,11 @@
+<style></style>
+<iframe id='website' src='about:blank'></iframe>
+<input type='url' id='link'/>
+<button onclick='fd()'>Go</button>
+<script>
+  var website = document.getElementById('website');
+  var link = document.getElementById('link');
+  function fd() {
+    website.src = link.value;
+  }
+</script>
